@@ -1,0 +1,26 @@
+# 数据库配置
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=your_password
+DB_NAME=gas_meter
+DB_PORT=3306
+
+# 摄像头配置（选择一种方式）
+# 方式一：本地USB/内置摄像头
+CAMERA_ID=0
+
+# 方式二：网络摄像头
+# CAMERA_MODE=stream            # 流模式：RTSP/MJPEG等
+# CAMERA_URL=rtsp://ip:554/xxx  # 示例RTSP地址
+# 或快照模式（每次抓取一张JPEG）
+# CAMERA_MODE=snapshot
+# CAMERA_URL=http://ip/snapshot.jpg
+
+# 可选：HTTP基本认证
+# CAMERA_USERNAME=admin
+# CAMERA_PASSWORD=123456
+
+INTERVAL_MINUTES=5
+
+# 图像识别配置
+OCR_LANG=chi_sim+eng 
